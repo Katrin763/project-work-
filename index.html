@@ -1,37 +1,123 @@
-<!DOCTYPE html>
+
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Портфоліо</title>
+    <style>
+        body {
+            background-color: #E3F2FD;
+            font-family: Arial, sans-serif;
+            color: #0D253F;
+            margin: 15px;
+        }
+        h1 {
+            text-align: center;
+            color: #1565C0;
+            margin-bottom: 15px;
+        }
+        .menu {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #BBDEFB;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        .menu th {
+            width: 33.3%;
+            padding: 12px;
+            border: 1px solid #90CAF9;
+        }
+        .menu a {
+            text-decoration: none;
+            color: #0D47A1;
+            font-weight: bold;
+        }
+        .quote {
+            text-align: center;
+            font-style: italic;
+            color: #1E88E5;
+            margin: 15px 0;
+        }
+        hr {
+            border: none;
+            height: 2px;
+            background-color: #90CAF9;
+            margin: 15px 0;
+        }
+        .main-table {
+            width: 100%;
+            background-color: #FFFFFF;
+            border-radius: 12px;
+            padding: 15px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        }
+        .photo-cell {
+            width: 35%;
+            text-align: center;
+            vertical-align: middle;
+        }
+        .photo-cell img {
+            width: 130px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 2px solid #64B5F6;
+            background-color: #BBDEFB;
+        }
+        .list-cell {
+            width: 65%;
+            vertical-align: top;
+            padding-left: 15px;
+        }
+        ol {
+            margin: 0;
+            padding-left: 20px;
+            line-height: 1.8;
+        }
+        .footer {
+            text-align: center;
+            font-size: 13px;
+            color: #1565C0;
+            margin-top: 20px;
+        }
+    </style>
 </head>
-<body style="background-color: #E3F2FD;">
+<body>
 
-    <h1 align="center">Портфоліо</h1>
-    <table width="100%" border="1">
+    <h1>Портфоліо</h1>
+
+    <table class="menu">
         <tr>
-            <th width="33%"><a href="#">Головна</a></th>
-            <th width="33%"><a href="#">Про мене</a></th>
-            <th width="33%"><a href="#">Контакти</a></th>
+            <th><a href="#">Головна</a></th>
+            <th><a href="#">Про мене</a></th>
+            <th><a href="#">Контакти</a></th>
         </tr>
     </table>
-    <p align="center"><i>Цитата</i></p>
+
+    <p class="quote">«Я така, яка я є, і мене це не лякає»</p>
 
     <hr>
-    <table width="100%" border="0">
+
+    <table class="main-table">
         <tr>
-            <td width="30%" align="center">
-                <img src="photo.jpg" alt="Моє фото" width="150">
+            <td class="photo-cell">
+                <img src="https://placeholder.com" alt="Моє фото">
             </td>
-            <td width="70%" valign="top">
+            <td class="list-cell">
                 <ol>
-                    <li>Перший пункт</li>
-                    <li>Другий пункт</li>
-                    <li>Третій пункт</li>
+                    <li><b>Ім'я та прізвище: Гавриш Катерина</b> </li>
+                    <li><b>Дата народження:10.12.2009</b> </li>
+                    <li><b>Місце навчання: Ніжинський ліцей Ніжинської міської ради при НДУ ім. М. Гоголя</b> </li>
+                    <li><b>Мої захоплення: люблю займатися рукоділлям, спортом, малювати, співати та танцювати.</b> </li>
                 </ol>
             </td>
         </tr>
     </table>
+
+    <div class="footer">
+        2026 © Моє портфоліо
+    </div>
 
 </body>
 </html>
