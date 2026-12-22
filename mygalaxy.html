@@ -4,6 +4,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Моя галактика</title>
     <style>
+        html {
+            scroll-behavior: smooth;
+        }
         body {
             background-color: aliceblue;
             font-family: Arial, sans-serif;
@@ -88,6 +91,11 @@
             border: 2px solid cornflowerblue;
             background-color: lightblue;
         }
+        .contact-link {
+            color: royalblue;
+            text-decoration: none;
+            font-weight: bold;
+        }
         .footer {
             text-align: center;
             font-size: 13px;
@@ -104,7 +112,7 @@
         <tr>
             <th><a href="index.html">Головна</a></th>
             <th><a href="mygalaxy.html">Моя галактика</a></th>
-            <th><a href="#">Контакти</a></th>
+            <th><a href="#contacts">Контакти</a></th>
         </tr>
     </table>
 
@@ -201,8 +209,42 @@
                 <table class="item-table">
                     <tr>
                         <td class="text-col">• <b>Мої досягнення:</b> участь в учнівських заходах,
-                        змаганнях, перемоги в олімпіадах за роки в школі та участь у конкурсі та змаганні "Джура" в  ліцеї.</td>
+                        змаганнях, перемоги в олімпіадах за роки в школі та участь у конкурсі в ліцеї.</td>
                         <td class="img-col"><img src="awards.jpg" alt="Нагороди" class="item-photo"></td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+
+    <table class="main-table" id="contacts">
+        <tr>
+            <td class="info-cell">
+                <h2>Як зі мною зв'язатися</h2>
+                <table class="item-table">
+                    <tr>
+                        <td class="text-col">• <b>Телефон:</b> +38 (0XX) XXX-XX-XX</td>
+                    </tr>
+                    <tr>
+                        <td class="text-col">• <b>Електронна пошта:</b> <a href="mailto:example@gmail.com" class="contact-link">example@gmail.com</a></td>
+                    </tr>
+                    <tr>
+                        <td class="text-col">• <b>Telegram / Viber:</b> @username</td>
+                    </tr>
+                </table>
+            </td>
+
+            <td class="info-cell">
+                <h2>Соціальні мережі та локація</h2>
+                <table class="item-table">
+                    <tr>
+                        <td class="text-col">• <b>Instagram:</b> <a href="#" class="contact-link">@instagram_nik</a></td>
+                    </tr>
+                    <tr>
+                        <td class="text-col">• <b>TikTok:</b> <a href="#" class="contact-link">@tiktok_nik</a></td>
+                    </tr>
+                    <tr>
+                        <td class="text-col">• <b>Місто:</b> м. Ніжин, Чернігівська область</td>
                     </tr>
                 </table>
             </td>
